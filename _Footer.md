@@ -1,5 +1,2 @@
 ## Contact Information
-
-Steven Tran 
-
-[LinkedIn](https://www.linkedin.com/in/steven-tran-26735b206/) | stevenntran@outlook.com
+Steven Tran - [LinkedIn](https://www.linkedin.com/in/steven-tran-26735b206/) | stevenntran@outlook.com | [GitHub](https://[github](https://github.com/Tran-Steven).com/Tran-Steven)
