@@ -24,11 +24,11 @@ This app is built with React & uses PostCSS for styling.
 <br>
 
 
-**3.** The URL object is then parsed and stored within a JSON String.
+**3.** The URL object is parsed and stored in a JSON object if it is a valid link and sent to the back-end to be dealt with.
 
 <br>
 
-DailyMotion's Data
+_*Parsed DailyMotion URL sent to back-end*_
 ```
 data: JSON.stringify({
         host: url.host,
@@ -37,7 +37,7 @@ data: JSON.stringify({
       })
 ```
 
-YouTube's Data
+*Parsed YouTube URL sent to back-end*
 ```
 data: JSON.stringify({
         host: url.host,
@@ -46,20 +46,15 @@ data: JSON.stringify({
       })
 ```
 
-More Detailed Documentation on the sent [YouTube and DailyMotion Data](www.google.com)
-
-
 <br>
 
-
-**4.** If the input is not a valid link, currently, it displays a message to the console, but informing the User is to be implemented soon.
+**4.** Currently, if the input is not a valid link, it will display a message to the console. This is temporary and will be changed in the future.
 ```
 else {
     console.log("Not valid link");
   }
 ```
 
-If the input is a valid link, it is sent to the Back-end to be dealt with.
 ## Back-end
 Back-end developed using Java Spring Boot with a PostgreSQL database. Data is structured and managed in a RESTful manner.
 
