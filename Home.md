@@ -7,4 +7,4 @@ We currently have documentation on the following topics:
 
 <br>
 
-If you're looking for a general overview of the project, please reference the [README](https://github.com/Tran-Steven/MultiPlaylist/blob/main/README.md). 
+If you're looking for a general overview of the project, please refer to the [README](https://github.com/Tran-Steven/MultiPlaylist/blob/main/README.md). 
