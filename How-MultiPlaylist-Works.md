@@ -13,18 +13,11 @@ This app is built with React & uses PostCSS for styling.
 <br>
 
 
-**2.** The object is then checked if the input is a shortened link. A GET request fetches the expanded link and sets the URL to the new link returned.
-```
-  if (url.hostname.includes("youtu.be" || "dai.ly")) {
-    url = await axios.get(url.href)
-  }
-```
-
 
 <br>
 
 
-**3.** The URL object is parsed and stored in a JSON object if it is a valid link and sent to the back-end to be dealt with.
+**2.** The URL object is parsed and stored in a JSON object if it is a valid link and sent to the back-end to be dealt with.
 
 <br>
 
@@ -48,7 +41,7 @@ data: JSON.stringify({
 
 <br>
 
-**4.** Currently, if the input is not a valid link, it will display a message to the console. This is temporary and will be changed in the future.
+**3.** Currently, if the input is not a valid link, it will display a message to the console. This is temporary and will be changed in the future.
 ```
 else {
     console.log("Not valid link");
